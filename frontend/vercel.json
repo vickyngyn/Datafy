@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://datafy-backend.onrender.com/docs"
+      "destination": "https://datafy-backend.onrender.com/:path"
     }
   ]
 }
